@@ -8,7 +8,7 @@ under 20 ms. Windows, macOS and Linux from one codebase: a Rust core drawn by
 Rune's own GPU renderer, with no webview and no JavaScript in the shipped app.
 
 ![Linux](https://img.shields.io/badge/Linux-tested-2ea44f?style=flat-square)
-![Windows](https://img.shields.io/badge/Windows-tested%20in%20a%20VM-2ea44f?style=flat-square)
+![Windows](https://img.shields.io/badge/Windows-daily%20driven-2ea44f?style=flat-square)
 ![macOS](https://img.shields.io/badge/macOS-untested-d29922?style=flat-square)
 
 > [!WARNING]
